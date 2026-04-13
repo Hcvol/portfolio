@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Courses</title>
+    <link rel="stylesheet" href="cssstyle.css">
+</head>
+<body>
+    <header>
+        <h1>My Enrolled Courses</h1>
+    </header>
+
+    <nav>
+    <a href="index.html">Home</a>
+        <a href="course_list.html">My Courses</a>
+        <a href="add_courses.html">Add Course</a>
+        <a href="contact_us.html">Contact Us</a>
+    </nav>
+
+<main>
+    <section>
+        <h2>Add a New Course</h2>
+        <form action="#">
+            <div>
+                <label>Course Name</label>
+                <input type="text" placeholder="Enter course title" required>
+            </div>
+            <div>
+                <label>Instructor</label>
+                <input type="text" placeholder="Instructor name" required>
+            </div>
+            <div>
+                <label>Credit Hours</label>
+                <input type="number" min="1" max="5" placeholder="1-5">
+            </div>
+            <div>
+                <label>Notes</label>
+                <textarea rows="4" placeholder="Enter course details or classroom location"></textarea>
+            </div>
+            <button type="submit">Add Course to Organizer</button>
+        </form>
+    </section>
+</main>
